@@ -1,0 +1,9 @@
+streamlit
+openai
+langchain
+langchain-community
+langchain-huggingface
+faiss-cpu
+pdfplumber
+docx2txt
+sentence-transformers
